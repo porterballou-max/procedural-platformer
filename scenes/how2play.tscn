@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://chcka8bt026ld"]
+
+[node name="How2Play" type="Control" unique_id=125454938]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=186022899]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="VBoxContainer" parent="VBoxContainer" unique_id=1244313733]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.7
+
+[node name="Label" type="Label" parent="VBoxContainer/Control" unique_id=1094978894]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 64
+text = "How To Play"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control2" type="VBoxContainer" parent="VBoxContainer" unique_id=558723492]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBoxContainer/Control2" unique_id=1864390334]
+layout_mode = 2
+text = "There's a flag on the far left and far right of each level.
+Your goal is to reach the left flag, then the right flag, and *then* go all the way back to the left flag."
+horizontal_alignment = 1

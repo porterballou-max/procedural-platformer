@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://03uysinin1gm"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_hnqra"]
+
+[resource]
+script = ExtResource("1_hnqra")
+text = "Groceries
+Milk (4)
+Red meat (a lot 
+Fiber?
+Flowers (black?) "
+caesar_offset = 2
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

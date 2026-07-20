@@ -1,0 +1,28 @@
+[gd_resource type="Theme" format=3 uid="uid://ba48fk184eewm"]
+
+[ext_resource type="FontFile" uid="uid://bi2ft6yttce6q" path="res://PixeloidMono.ttf" id="1_poxix"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4y8fk"]
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_poxix"]
+bg_color = Color(0.25565878, 0.2556588, 0.25565875, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+
+[resource]
+Button/font_sizes/font_size = 9
+Button/fonts/font = ExtResource("1_poxix")
+GridContainer/constants/h_separation = 2
+GridContainer/constants/v_separation = 2
+HBoxContainer/constants/separation = 0
+Panel/styles/panel = SubResource("StyleBoxFlat_4y8fk")
+RichTextLabel/font_sizes/normal_font_size = 9
+RichTextLabel/fonts/normal_font = ExtResource("1_poxix")
+RichTextLabel/styles/normal = SubResource("StyleBoxFlat_poxix")
+VBoxContainer/constants/separation = 0

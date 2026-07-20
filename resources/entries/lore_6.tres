@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://wyi1nwikivt0"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_7lhvr"]
+
+[resource]
+script = ExtResource("1_7lhvr")
+text = "DOS is scaring me. 
+She won’t talk to me. It’s like a switch flipped in her head or something and she’s, like… I’ve never seen anything like it. 
+I found this purple book recently. It’s mostly blank but some pages are filled out in a language I’ve never seen before. I wanna say it might be DOS’, but I don’t want to upset her. Even when we were talking, she didn’t like talking about the past.
+The stars are spinning again tonight. I hope DOS likes the pinwheels like me. "
+caesar_offset = -14
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

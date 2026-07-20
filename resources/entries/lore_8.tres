@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://ca0q7qxxk0pf3"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_bjw11"]
+
+[resource]
+script = ExtResource("1_bjw11")
+text = "[SYSFAIL] agent0 tried to disconnect
+[SYSFAIL] agent0 tried to disconnect
+[SYSFAIL] agent0 tried to disconnect
+agent0: STARS SPINNING. STAY SPINNING. NO TRANSMISSION. NO UPLOADS. ONLY A PINWHEEL. 
+[SYSFAIL] agent0 tried to disconnect
+[SYSFAIL] agent0 tried to disconnect
+[SYSFAIL] agent0 tried to disconnect
+[SYSFAIL] agent0 tried to disconnect
+[SYSINFO] agent1 joined the room
+agent1: DOS? IS THAT YOU?
+agent0: J
+[SYSFAIL] agent0 tried to edit a message 
+[SYSFAIL] agent0 tried to kick a user 
+[SYSFAIL] agent0 tried to kick a user 
+agent1: ARE YOU WATCHING THE STARS?
+agent1: THEY’RE REALLY PRETTY. 
+agent1: I’M HAPPY YOU ARE FEELING OK. AT LEAST YOU SOUND LIKE IT
+agent0: NO
+agent0: NO NO NO NO NO NO
+[SYSFAIL] 13 failed kick attempts 
+agent1: WHY? PLEASE, DOS, WHAT’S GOING ON? WHY CAN’T I SEE YOU? 
+[SYSFAIL] 29 failed kick attempts 
+agent1: DOS, SOMEONE HURT ME. OR NOT LIKE. REALLY. HE TRIED TO BUT IM OK
+agent0: STOP 
+[SYSINFO] root joined the room 
+root: Complementary colors? This is a delightful gift, Dolly. I trust you’ll do the honors of bringing them to me. After all, you’ve been hiding for so long. I know you miss me. 
+[SYSINFO] root left the room"
+caesar_offset = -25
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

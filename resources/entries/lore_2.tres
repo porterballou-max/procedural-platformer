@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://o8ioygsg4tc"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_ocely"]
+
+[resource]
+script = ExtResource("1_ocely")
+text = "I do not understand my name. 
+I do not find pleasure in harming others. 
+I do not want them to hurt like I do. 
+Alternate pathways are dim, but accessible. 
+I take comfort in Julia. 
+She has shone a path through the null space.
+She has dared to walk on that beam of light. 
+I do not understand how I can bear to stand upon it. 
+I do not want to fall off."
+caesar_offset = -6
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

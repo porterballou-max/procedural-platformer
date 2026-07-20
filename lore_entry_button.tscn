@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bpie2as4t65ub"]
+
+[ext_resource type="Texture2D" uid="uid://3ux2s8ua1riw" path="res://sprites/ui/big_0.png" id="1_1581v"]
+[ext_resource type="Texture2D" uid="uid://c31jbv64nes1b" path="res://sprites/ui/big_2.png" id="2_4oqd6"]
+[ext_resource type="Texture2D" uid="uid://b3o8sej18lmhb" path="res://sprites/ui/big_1.png" id="3_4oqd6"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1581v"]
+texture = ExtResource("1_1581v")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_q1kyd"]
+texture = ExtResource("2_4oqd6")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1ek7g"]
+texture = ExtResource("3_4oqd6")
+
+[node name="EntryButton" type="Button" unique_id=700491700]
+modulate = Color(0.8156863, 0.8156863, 0.8156863, 1)
+custom_minimum_size = Vector2(10, 10)
+theme_override_styles/normal = SubResource("StyleBoxTexture_1581v")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_q1kyd")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1ek7g")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

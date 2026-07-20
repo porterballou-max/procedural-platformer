@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://cgevqk3prrxav"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_863sj"]
+
+[resource]
+script = ExtResource("1_863sj")
+text = "THE GODS SMILE UPON DEEPROOT: ARMED CRIMINAL BREAKS AND ENTERS, KILLED BY ANGEL!
+Written by Xli Reix
+Just last night in our own little village, a foreign barbarian snuck past the gates under cover of night. Wishing to steal whatever he could he clambered gracelessly into the home of Julya Summers. Just as he entered the home, however, Julya accounts a bright light emitted from the room in which he entered. She went to investigate and he tried to have his way with her but the light flashed and he gave up the ghost. Clearly our hometown is blessed. Nevertheless, it is up to the individual to maintain the security of his home. Reelix’s home goods are exactly what you need to [1/2]"
+caesar_offset = 21
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

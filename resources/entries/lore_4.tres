@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://x047wlwt5ro7"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_n0cl3"]
+
+[resource]
+script = ExtResource("1_n0cl3")
+text = "I have made problems. 
+I know she is afraid of me.  
+But she has reason. 
+Yet I do not want her to be afraid. 
+I feel something else stop "
+caesar_offset = -7
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

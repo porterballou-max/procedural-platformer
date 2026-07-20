@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://cva4mswe813ol"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_ukibq"]
+
+[resource]
+script = ExtResource("1_ukibq")
+text = "TO: 37462627347@garble.it
+FROM: noreply@sixthsenseenterprises.nat
+SUBJECT: Re:
+
+nullWe apologize sincerely for the malfunctioning device. 
+
+A new device is en route to the current device’s location. It will be replaced by your assigned person.
+
+Thank you, 
+
+Jude Burrows Hooks
+
+Sixth Sense Enterprises, a National Enterprise"
+caesar_offset = -3
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

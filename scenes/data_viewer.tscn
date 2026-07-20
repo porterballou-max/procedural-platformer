@@ -1,0 +1,164 @@
+[gd_scene format=3 uid="uid://d13wtv5fu3uk1"]
+
+[ext_resource type="Theme" uid="uid://ba48fk184eewm" path="res://themes/data_viewer_theme.tres" id="1_sydwl"]
+[ext_resource type="Script" uid="uid://b30l1dcdtx6o7" path="res://scripts/lore_viewer/lore_viewer.gd" id="2_rcw51"]
+[ext_resource type="AudioStream" uid="uid://bn7gi7de6chs4" path="res://sounds/entry_click.wav" id="3_h7wat"]
+[ext_resource type="AudioStream" uid="uid://keeyq1o8do45" path="res://sounds/cipher_step.wav" id="4_7spsg"]
+
+[node name="LoreViewer" type="Control" unique_id=1019700655 node_paths=PackedStringArray("lore_entry_buttons_container", "cipher_value_label", "current_entry_label", "alphabet_label", "audio_player")]
+process_mode = 3
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_sydwl")
+script = ExtResource("2_rcw51")
+lore_entry_buttons_container = NodePath("VBoxContainer/Body/Left/Panel/EntrySelector/GridContainer")
+cipher_value_label = NodePath("VBoxContainer/Body/Left/HBoxContainer/Label")
+current_entry_label = NodePath("VBoxContainer/Body/Right/EntryBody")
+alphabet_label = NodePath("VBoxContainer/Body/Left/RichTextLabel")
+alphabet_symbol_freed_color = Color(1, 1, 1, 1)
+audio_player = NodePath("AudioStreamPlayer")
+sfx_entry_open = ExtResource("3_h7wat")
+sfx_cipher_step = ExtResource("4_7spsg")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1587196855]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Header" type="Control" parent="VBoxContainer" unique_id=1556921321]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+
+[node name="Label" type="RichTextLabel" parent="VBoxContainer/Header" unique_id=1492490063]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "- DATA VIEWER -"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Body" type="HBoxContainer" parent="VBoxContainer" unique_id=428736111]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 6.0
+
+[node name="Left" type="VBoxContainer" parent="VBoxContainer/Body" unique_id=1530448464]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="RichTextLabel" parent="VBoxContainer/Body/Left" unique_id=1308385603]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+text = "CHOOSE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel" type="Panel" parent="VBoxContainer/Body/Left" unique_id=1012090230]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="EntrySelector" type="CenterContainer" parent="VBoxContainer/Body/Left/Panel" unique_id=1282017905]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/Body/Left/Panel/EntrySelector" unique_id=905616030]
+layout_mode = 2
+columns = 4
+
+[node name="Label2" type="RichTextLabel" parent="VBoxContainer/Body/Left" unique_id=292805071]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+text = "CIPHER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Body/Left" unique_id=890348352]
+layout_mode = 2
+alignment = 1
+
+[node name="CipherDownButton" type="Button" parent="VBoxContainer/Body/Left/HBoxContainer" unique_id=1019284511]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "-"
+
+[node name="Label" type="RichTextLabel" parent="VBoxContainer/Body/Left/HBoxContainer" unique_id=1525169760]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CipherUpButton" type="Button" parent="VBoxContainer/Body/Left/HBoxContainer" unique_id=1823246164]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "+"
+
+[node name="Label3" type="RichTextLabel" parent="VBoxContainer/Body/Left" unique_id=771490143]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+text = "ALPHABET"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="VBoxContainer/Body/Left" unique_id=1764243743]
+layout_mode = 2
+size_flags_vertical = 3
+text = "ABCDEFG
+HIJKLMN
+OPQRSTU
+VWXYZ"
+horizontal_alignment = 1
+
+[node name="Right" type="VBoxContainer" parent="VBoxContainer/Body" unique_id=1590589388]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 3.5
+theme_override_constants/separation = 0
+
+[node name="Label" type="RichTextLabel" parent="VBoxContainer/Body/Right" unique_id=861312434]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+text = " READ"
+vertical_alignment = 1
+
+[node name="EntryBody" type="RichTextLabel" parent="VBoxContainer/Body/Right" unique_id=22570558]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_vertical = 3
+text = "???? ??? ????? ?? ??????? ?? ? ???. ??????? ???? ???"
+autowrap_mode = 1
+
+[node name="HideButton" type="Button" parent="." unique_id=2047003287]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -24.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "X"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1321916862]
+
+[connection signal="pressed" from="VBoxContainer/Body/Left/HBoxContainer/CipherDownButton" to="." method="_on_cipher_down_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Body/Left/HBoxContainer/CipherUpButton" to="." method="_on_cipher_up_button_pressed"]
+[connection signal="pressed" from="HideButton" to="." method="_on_hide_button_pressed"]

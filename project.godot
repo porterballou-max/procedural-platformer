@@ -1,0 +1,32 @@
+config_version=5
+
+[application]
+
+config/name="finish (4.6)"
+run/main_scene="uid://d3hcjssjkwd31"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+PROGRESS_TRACKER="*uid://c5uatf7peq3lv"
+
+[display]
+
+window/size/viewport_width=300
+window/size/viewport_height=200
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
+environment/defaults/default_clear_color=Color(0.10980392, 0.10980392, 0.1254902, 1)
+2d/snap/snap_2d_vertices_to_pixel=true

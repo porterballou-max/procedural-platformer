@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://dwcft2drlua7a"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_qg7rc"]
+
+[resource]
+script = ExtResource("1_qg7rc")
+text = "Cycle 2e7 
+Moon 0.75
+Man it’s so pretty tonight. The stars are doing that thing again where they spin in place. I love Pinwheel. I love how they use that kinda look in all their album covers. 
+OH ALSO!! I met someone today! Her name is DOS. She’s been having a really rough time. She’s huge! Carnivore. Big claws and deep almost purple-y fur. 
+She almost gave me a heart attack when I saw her under the bridge. I didn’t know how anyone else missed her! She was trying to fix the bridge but uh, sticks can’t hold up all that stone. I appreciate the attempt I think?  
+She’s at my house tonight. She’s got an appetite as big as she is tall! I’ll have to ask her what her first language is because she says the names of food in such a funny way. She always emphasizes the first syllable. "
+caesar_offset = 11
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"

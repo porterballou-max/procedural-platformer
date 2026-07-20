@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://d3hcjssjkwd31"]
+
+[ext_resource type="Theme" uid="uid://ba48fk184eewm" path="res://themes/data_viewer_theme.tres" id="1_4ignj"]
+[ext_resource type="Script" uid="uid://d0p3stfp2b57c" path="res://scripts/title_screen.gd" id="1_wosw1"]
+
+[node name="Title" type="Node2D" unique_id=427549866 node_paths=PackedStringArray("rich_text_label")]
+script = ExtResource("1_wosw1")
+rich_text_label = NodePath("CanvasLayer/RichTextLabel")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=679903482]
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=826217673]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_4ignj")
+text = "owner@pc: nav ./scripts/networking/tproject
+owner@pc$scripts: run breaker.sc --a 8.8.8.8
+...
+...
+...
+## CONNECTION ESTABLISHED ##
+...
+...
+...
+## CRITICAL ##
+automated brute force failure
+manually attempt brute force entry? (y/n)
+
+>"

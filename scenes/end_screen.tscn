@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://dir1jqep81drp"]
+
+[ext_resource type="Theme" uid="uid://ba48fk184eewm" path="res://themes/data_viewer_theme.tres" id="1_my301"]
+
+[node name="Win" type="Control" unique_id=218120551]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_my301")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1468585549]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=953130278]
+custom_minimum_size = Vector2(240, 100)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/Panel" unique_id=317636258]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="RichTextLabel" parent="CenterContainer/Panel/VBoxContainer" unique_id=1150179123]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 6
+text = "repeat doc.eff | extr '//'*
+// WE NEED MORE RESOURCES TO CIRCUMVENT THE BRUTE FORCE ATTEMPTS. WHY DOESN'T LEONARD WANT A LOCKOUT BEHAVIOR AGAIN? -t  
+// LEONARD REALLY SHOULDN'T HAVE ADMIN ACCESS
+// HE'S ONLY CAUSING TROUBLE. -q
+// This isn't a chatroom. -Ernest"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/Panel/VBoxContainer" unique_id=108310505]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+theme_override_constants/separation = 4
+alignment = 1
+
+[node name="ReplayButton" type="Button" parent="CenterContainer/Panel/VBoxContainer/HBoxContainer" unique_id=757564770]
+custom_minimum_size = Vector2(50, 15)
+layout_mode = 2
+size_flags_vertical = 4
+text = "REPEAT"
+
+[node name="ViewDataButton" type="Button" parent="CenterContainer/Panel/VBoxContainer/HBoxContainer" unique_id=771961699]
+custom_minimum_size = Vector2(50, 15)
+layout_mode = 2
+size_flags_vertical = 4
+text = "- ? -"
+
+[node name="TitleButton" type="Button" parent="CenterContainer/Panel/VBoxContainer/HBoxContainer" unique_id=649350481]
+custom_minimum_size = Vector2(50, 15)
+layout_mode = 2
+size_flags_vertical = 4
+text = "EXIT"

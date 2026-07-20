@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LoreEntry" format=3 uid="uid://b737m80d8oi3g"]
+
+[ext_resource type="Script" uid="uid://c3gqy1c2u2b31" path="res://scripts/lore/lore_entry.gd" id="1_qm66t"]
+
+[resource]
+script = ExtResource("1_qm66t")
+text = "TO: rodnedark@hremail.net
+FROM: 293736161@garble.it
+SUBJECT: Re: 
+
+I told you not to use your personal email for these matters, much less with a public connection. Fortunately for you, I’m not in the mood to postpone my upcoming snack. 
+
+Get that recipe back to me as soon as you can. It’s crucial that we prepare our meal before the banquet. It is going to be served raw. No cooking. 
+
+You know the way to the show building. It’s been recently renovated and I think you’ll be impressed by the new color scheme. You know how much of a painter I am.  "
+caesar_offset = 4
+metadata/_custom_type_script = "uid://c3gqy1c2u2b31"
